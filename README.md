@@ -1,6 +1,6 @@
 # US case law: The trial and other courts of Florida
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Florida, United States, which global-law reads at `united-states/florida-other-courts/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Florida, United States, which global-law reads at `united-states/florida/other-courts/caselaw/`.
 
 Every published opinion of the trial and other courts of Florida in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 5,111 decisions from 1840-08-18 to the end of the source (Fla. Supp. 2d, Fla. Supp., F. Cas., So.2d).
